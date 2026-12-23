@@ -1,0 +1,33 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "asset": { "type": "string" },
+      "question": { "type": "string" },
+      "pricing_model": { "type": "string" },
+      "spot": { "type": "number" },
+      "strike": { "type": "number" },
+      "sigma_ann": { "type": "number" },
+      "hours_to_expiry": { "type": "number" },
+      "volume_24h": { "type": "number" },
+      "p_binomial": { "type": "number" },
+      "best_bid": { "type": "number" },
+      "best_ask": { "type": "number" },
+      "total_friction": { "type": "number" },
+      "net_edge_yes": { "type": "number" },
+      "net_edge_no": { "type": "number" },
+      "quarter_kelly_usd": { "type": "number" },
+      "signal": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Edge & Friction Overview",
+      "transformation": {
+        "fields": ["asset", "question", "pricing_model", "p_binomial", "best_ask", "total_friction", "net_edge_yes", "net_edge_no", "signal"]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

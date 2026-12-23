@@ -1,0 +1,45 @@
+{
+  "title": "Polymarket Edge & Friction Scanner Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "maxMarkets": {
+      "title": "Max Active Markets",
+      "type": "integer",
+      "description": "Maximum number of active liquid crypto markets to evaluate.",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "latencyMs": {
+      "title": "Simulated Execution Latency (ms)",
+      "type": "number",
+      "description": "Execution latency assumption for adverse-selection penalty.",
+      "default": 250
+    },
+    "feeBps": {
+      "title": "Taker Fee (bps)",
+      "type": "number",
+      "description": "Assumed taker fee in basis points (100 bps = 1%).",
+      "default": 150
+    },
+    "slippageBps": {
+      "title": "Slippage (bps)",
+      "type": "number",
+      "description": "Assumed order-book slippage in basis points.",
+      "default": 50
+    },
+    "bankrollUsd": {
+      "title": "Virtual Bankroll (USD)",
+      "type": "number",
+      "description": "Paper-trading bankroll used for 1/4 Kelly sizing.",
+      "default": 1000
+    },
+    "offlineDemo": {
+      "title": "Offline Demo Mode",
+      "type": "boolean",
+      "description": "Return deterministic sample data for CI smoke tests without external network calls.",
+      "default": false
+    }
+  }
+}

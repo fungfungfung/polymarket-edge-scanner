@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "polymarket-edge-friction-scanner",
+  "title": "Polymarket Crypto Binomial & Friction Edge Scanner (MCP Ready)",
+  "description": "Read-only quantitative scanner for active Polymarket crypto markets. Computes CRR-50 binomial digital & one-touch barrier fair probabilities vs Binance/Kraken/Coinbase realized volatility, then deducts spread, taker fee, slippage, and latency penalties. Zero wallets, zero real orders.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

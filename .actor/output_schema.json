@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Polymarket Edge Scanner Output",
+  "properties": {
+    "markets": {
+      "type": "string",
+      "title": "Scored Markets Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
