@@ -1,5 +1,6 @@
 {
   "title": "Polymarket Edge & Friction Scanner Input",
+  "description": "Zero wallet and zero API key needed. Apify Free Plan ($5/month credit) covers 500 free market scans ($0.01/market) — click Start with default settings for live results in ~4 seconds!",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -7,7 +8,7 @@
       "title": "Max Active Markets",
       "type": "integer",
       "description": "Maximum number of active liquid crypto markets to evaluate.",
-      "default": 25,
+      "default": 10,
       "minimum": 1,
       "maximum": 100
     },
